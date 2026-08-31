@@ -1,0 +1,3 @@
+Book|B001|C++ How to Program|Deitel|2020|978-0-13-528902-2|Programming|3
+Book|B002|Clean Code|Robert Martin|2008|978-0-13-235088-4|Software Engineering|2
+Journal|J001|IEEE Software|IEEE|2023|0740-7459|40|3

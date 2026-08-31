@@ -1,0 +1,4 @@
+CS-101|Ali Hassan|3.8|3
+CS-102|Fatima Malik|3.5|4
+CS-103|Umar Farooq|2.9|5
+MS-001|Zara Ahmed|3.9|2
